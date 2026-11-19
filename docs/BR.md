@@ -395,7 +395,7 @@ The Definitions found in the CA/Browser Forum's Network and Certificate System S
 
 **Key Generation Record**: The record that a CA creates of the generation of a CA Key Pair, as described in [Section 6.1.1.1](#6111-ca-key-pair-generation).
 
-**Key Generation Script**: A documented plan of procedures for the generation of a CA Key Pair.
+**Key Generation Script**: A documented plan of procedures for the generation of a CA Key Pair, as described in [Section 6.1.1.1](#6111-ca-key-pair-generation).
 
 **Key Pair**: The Private Key and its associated Public Key.
 
