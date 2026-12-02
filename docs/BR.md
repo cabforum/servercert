@@ -166,7 +166,7 @@ The following Certificate Policy identifiers are reserved for use by CAs to asse
 | 2.2.9 | SC101 | Clarify Authorization Domain Names                                                      | 2026-07-02 | 2026-08-06 |
 | 2.3.0 | SC100 | DNSSEC Clarification and Consolidation                                                  | 2026-08-06 | 2026-09-07 |
 | 2.3.1 | SC104 | Set presence of AIA extension to SHOULD for Subscriber Certificates                     | 2026-09-03 | 2026-10-04 |
-| 2.3.2 | SC104 | Remove High Risk language                                                               | 2026-11-02 | 2026-12-03 |
+| 2.3.2 | SC105 | Remove High Risk language                                                               | 2026-11-02 | 2026-12-03 |
 
 \* Effective Date and Additionally Relevant Compliance Date(s)
 
