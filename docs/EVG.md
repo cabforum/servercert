@@ -1,10 +1,10 @@
 ---
 title: Guidelines for the Issuance and Management of Extended Validation Certificates
 
-subtitle: Version 2.0.4
+subtitle: Version 2.0.5
 author:
   - CA/Browser Forum
-date: 13 August, 2026
+date: 2 December, 2026
 copyright: |
   Copyright 2026 CA/Browser Forum
 
@@ -88,6 +88,7 @@ These Guidelines do not address the verification of information, or the issuance
 | 2.0.2 | SC095 | Clean-up 2025                                                                            | 2026-02-27 | 2026-05-04 |
 | 2.0.3 | SC087 | Registration Number Improvement for EV Certificates                                      | 2026-06-03 | 2026-07-06 |
 | 2.0.4 | SC102 | EV Domain Reuse and Validity Alignment                                                   | 2026-07-14 | 2026-08-13 |
+| 2.0.5 | SC105 | Remove High Risk language                                                                | 2026-11-02 | 2026-12-03 |
 
 \* Effective Date and Additionally Relevant Compliance Date(s)
 
