@@ -5,7 +5,7 @@ subtitle: Version 2.3.2
 author:
   - CA/Browser Forum
 
-date: 2-Dec-2026
+date: 3-Dec-2026
 
 copyright: |
   Copyright 2026 CA/Browser Forum
