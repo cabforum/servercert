@@ -4,7 +4,7 @@ title: Guidelines for the Issuance and Management of Extended Validation Certifi
 subtitle: Version 2.0.5
 author:
   - CA/Browser Forum
-date: 2 December, 2026
+date: 3 December, 2026
 copyright: |
   Copyright 2026 CA/Browser Forum
 
