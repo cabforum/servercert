@@ -3397,7 +3397,7 @@ Each `SerializedSCT` included within the `SignedCertificateTimestampList` MUST b
 
 1. A `SignedCertificateTimestamp`, as specified in [RFC 6962, Section 3.2](https://datatracker.ietf.org/doc/html/rfc6962#section-3.2), for a `PreCert` `LogEntryType` that corresponds to the current certificate.
 
-2. For Subscriber Certificates only, a `TransItem` with a `versioned_type` of `alternate_issuer_info`, as specified in [Embedded Alternate Issuer Certificates](https://datatracker.ietf.org/doc/draft-davidben-lamps-turducken-certs/), from which an alternate certificate for the current certificate can be reconstructed as described in that specification.
+2. For Subscriber Certificates only, a `TransItem` with a `versioned_type` of `alternate_issuer_info`, as specified in draft 02 or newer of "Embedded Alternate Issuer Certificates," available at https://datatracker.ietf.org/doc/draft-davidben-lamps-turducken-certs/, from which an alternate certificate for the current certificate can be reconstructed as described in that specification.
    
 ##### 7.1.2.11.4 Subject Key Identifier
 
