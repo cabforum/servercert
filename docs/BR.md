@@ -3393,11 +3393,11 @@ A `fullName` MUST contain at least one `GeneralName`; it MAY contain more than o
 
 If present, the Signed Certificate Timestamp List extension contents MUST be an `OCTET STRING` containing the encoded `SignedCertificateTimestampList`, as specified in [RFC 6962, Section 3.3](https://datatracker.ietf.org/doc/html/rfc6962#section-3.3).
 
-Each `SerializedSCT` included within the `SignedCertificateTimestampList` MUST be one of the following:
+Each `SignedCertificateTimestamp` included within the `SignedCertificateTimestampList` MUST be for a `PreCert` `LogEntryType` that corresponds to the current certificate.
 
-1. A `SignedCertificateTimestamp`, as specified in [RFC 6962, Section 3.2](https://datatracker.ietf.org/doc/html/rfc6962#section-3.2), for a `PreCert` `LogEntryType` that corresponds to the current certificate.
-
-2. For Subscriber Certificates only, a `TransItem` with a `versioned_type` of `alternate_issuer_info`, as specified in draft 02 or newer of "Embedded Alternate Issuer Certificates," available at https://datatracker.ietf.org/doc/draft-davidben-lamps-turducken-certs/, from which an alternate certificate for the current certificate can be reconstructed as described in that specification.
+For Subscriber Certificates only, the `SignedCertificateTimestampList` MAY also include a structure that begins with a value other than the `sct_version` `v1(0)`, provided that:
+- Section 7.1 of the CA's CP/CPS identifies the structure and the publicly available specification that defines it; and
+- the structure meets the requirements of [Section 7.1.2.11.5](#712115-other-extensions).
    
 ##### 7.1.2.11.4 Subject Key Identifier
 
