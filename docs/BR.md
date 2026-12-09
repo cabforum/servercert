@@ -3395,10 +3395,11 @@ If present, the Signed Certificate Timestamp List extension contents MUST be an 
 
 Each `SignedCertificateTimestamp` included within the `SignedCertificateTimestampList` MUST be for a `PreCert` `LogEntryType` that corresponds to the current certificate.
 
-For Subscriber Certificates only, the `SignedCertificateTimestampList` MAY also include a structure that begins with a value other than the `sct_version` `v1(0)`, provided that:
+For Subscriber Certificates only, the `SignedCertificateTimestampList` MAY also include a structure whose first octet is not `0x00` (the `sct_version` value `v1`), provided that:
+
 - Section 7.1 of the CA's CP/CPS identifies the structure and the publicly available specification that defines it; and
 - the structure meets the requirements of [Section 7.1.2.11.5](#712115-other-extensions).
-   
+
 ##### 7.1.2.11.4 Subject Key Identifier
 
 If present, the `subjectKeyIdentifier` MUST be set as defined within [RFC 5280, Section 4.2.1.2](https://datatracker.ietf.org/doc/html/rfc5280#section-4.2.1.2). The CA MUST generate a `subjectKeyIdentifier` that is unique within the scope of all Certificates it has issued for each unique public key (the `subjectPublicKeyInfo` field of the `tbsCertificate`). For example, CAs may generate the subject key identifier using an algorithm derived from the public key, or may generate a sufficiently-large unique number, such as by using a CSPRNG.
