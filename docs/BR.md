@@ -3395,7 +3395,7 @@ If present, the Signed Certificate Timestamp List extension contents MUST be an 
 
 Each `SignedCertificateTimestamp` included within the `SignedCertificateTimestampList` MUST be for a `PreCert` `LogEntryType` that corresponds to the current certificate.
 
-For Subscriber Certificates only, the `SignedCertificateTimestampList` MAY also include a `SerializedSCT` whose contents begin with an octet other than `0x00` (the `sct_version` value `v1`), provided that:
+For Subscriber Certificates only, the `SignedCertificateTimestampList` MAY also include one or more `SerializedSCT` entries whose contents begin with an octet other than `0x00` (the `sct_version` value `v1`), provided that, for each such `SerializedSCT`:
 
 - Section 7.1 (or one of its subsections) of the CA's CP/CPS identifies the `SerializedSCT` and the publicly available specification that defines its contents;
 - its contents are encoded as that specification defines;
