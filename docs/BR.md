@@ -1004,6 +1004,8 @@ Confirming the Applicant's control over the ADN by negotiating a new application
 
 The token (as defined in [RFC 8737, Section 3](https://datatracker.ietf.org/doc/html/rfc8737#section-3)) MUST NOT be used for more than 30 days from its creation. The CPS MAY specify a shorter validity period for the token, in which case the CA MUST follow its CPS.
 
+To allow Encrypted Client Hello (ECH), the ALPN and SNI extensions required by RFC 8737, Section 3, step 3 MAY be provided in the ClientHelloInner as described by [RFC 9849](https://www.rfc-editor.org/info/rfc9849/).
+
 Except for Onion Domain Names, CAs performing validations using this method MUST implement Multi-Perspective Issuance Corroboration as specified in [Section 3.2.2.9](#3229-multi-perspective-issuance-corroboration). To count as corroborating, a Network Perspective MUST observe the same challenge information (i.e. token) as the Primary Network Perspective.
 
 ##### 3.2.2.4.21 DNS Labeled with Account ID - ACME
