@@ -3397,7 +3397,7 @@ Each `SignedCertificateTimestamp` included within the `SignedCertificateTimestam
 
 For Subscriber Certificates only, the `SignedCertificateTimestampList` MAY also include one or more `SerializedSCT` entries whose contents begin with an octet other than `0x00` (the `sct_version` value `v1`), provided that, for each such `SerializedSCT`:
 
-- Section 7.1 (or one of its subsections) of the CA's CP/CPS identifies the `SerializedSCT` and the publicly available specification that defines its contents;
+- Section 7.1 (or one of its subsections) of the CA's CPS or combined CP/CPS identifies the `SerializedSCT` and the publicly available specification that defines its contents;
 - its contents are encoded as that specification defines;
 - its contents apply in the context of the public Internet; and
 - its contents do not include semantics that will mislead the Relying Party about certificate information verified by the CA.
