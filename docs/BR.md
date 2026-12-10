@@ -630,11 +630,15 @@ NIST SP 800-89, Recommendation for Obtaining Assurances for Digital Signature Ap
 
 [RFC 8659](https://datatracker.ietf.org/doc/html/rfc8659), Request for Comments: 8659, DNS Certification Authority Authorization (CAA) Resource Record. P. Hallam-Baker, et al. November 2019.
 
+[RFC 8737](https://www.rfc-editor.org/info/rfc8737/), Request for Comments: 8737, Automated Certificate Management Environment (ACME) TLS Application-Layer Protocol Negotiation (ALPN) Challenge Extension. R.B. Shoemaker. February 2020.
+
 [RFC 8738](https://datatracker.ietf.org/doc/html/rfc8738), Request for Comments: 8738, Automated Certificate Management Environment (ACME) IP Identifier Validation Extension. R.B.Shoemaker, Ed. February 2020.
 
 [RFC 8954](https://datatracker.ietf.org/doc/html/rfc8954), Request for Comments: 8954, Online Certificate Status Protocol (OCSP) Nonce Extension. M. Sahni, Ed. November 2020.
 
 [RFC 9082](https://datatracker.ietf.org/doc/html/rfc9082), Request for Comments: 9082, Registration Data Access Protocol (RDAP) Query Format. S. Hollenbeck, A. Newton, et al. June 2021.
+
+[RFC 9849](https://www.rfc-editor.org/info/rfc9849/), Request for Comments: 9849, TLS Encrypted Client Hello. E. Rescorla, et al. March 2026.
 
 WebTrust for Certification Authorities, SSL Baseline with Network Security, available at
 <https://www.cpacanada.ca/en/business-and-accounting-resources/audit-and-assurance/overview-of-webtrust-services/principles-and-criteria>.
@@ -1000,11 +1004,11 @@ Except for Onion Domain Names, CAs performing validations using this method MUST
 
 ##### 3.2.2.4.20 TLS Using ALPN
 
-Confirming the Applicant's control over the ADN by negotiating a new application layer protocol using the TLS Application-Layer Protocol Negotiation (ALPN) Extension [RFC 7301](https://datatracker.ietf.org/doc/html/rfc7301) as defined in [RFC 8737](https://datatracker.ietf.org/doc/html/rfc8737). The following are additive requirements to [RFC 8737](https://datatracker.ietf.org/doc/html/rfc8737).
+Confirming the Applicant's control over the ADN by negotiating a new application layer protocol using the TLS Application-Layer Protocol Negotiation (ALPN) Extension [RFC 7301](https://datatracker.ietf.org/doc/html/rfc7301) as defined in [RFC 8737](https://www.rfc-editor.org/info/rfc8737/). The following are additive requirements to [RFC 8737](https://datatracker.ietf.org/doc/html/rfc8737).
 
-The token (as defined in [RFC 8737, Section 3](https://datatracker.ietf.org/doc/html/rfc8737#section-3)) MUST NOT be used for more than 30 days from its creation. The CPS MAY specify a shorter validity period for the token, in which case the CA MUST follow its CPS.
+The token (as defined in [RFC 8737, Section 3](https://www.rfc-editor.org/info/rfc8737/#section-3)) MUST NOT be used for more than 30 days from its creation. The CPS MAY specify a shorter validity period for the token, in which case the CA MUST follow its CPS.
 
-To allow Encrypted Client Hello (ECH), the ALPN and SNI extensions required by RFC 8737, Section 3, step 3 MAY be provided in the ClientHelloInner as described by [RFC 9849](https://www.rfc-editor.org/info/rfc9849/).
+To allow Encrypted Client Hello (ECH), the ALPN and SNI extensions required by [RFC 8737, Section 3](https://www.rfc-editor.org/info/rfc8737/#section-3), step 3 MAY be provided in the ClientHelloInner as described by [RFC 9849](https://www.rfc-editor.org/info/rfc9849/).
 
 Except for Onion Domain Names, CAs performing validations using this method MUST implement Multi-Perspective Issuance Corroboration as specified in [Section 3.2.2.9](#3229-multi-perspective-issuance-corroboration). To count as corroborating, a Network Perspective MUST observe the same challenge information (i.e. token) as the Primary Network Perspective.
 
